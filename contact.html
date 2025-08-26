@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contato</title>
+  <link href="dist/output.css" rel="stylesheet">
+</head>
+<body class="bg-white text-gray-900">
+  <div class="flex min-h-screen">
+    <!-- Menu Hamburguer -->
+    <button id="menuBtn" class="md:hidden fixed top-4 left-4 z-50 bg-[#222] p-2 rounded text-white focus:outline-none">
+      <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+      </svg>
+    </button>
+    <!-- Sidebar padrão para desktop -->
+  <aside class="bg-white shadow h-screen w-16 md:w-64 p-2 md:p-6 fixed md:relative transition-all duration-300 md:min-h-screen z-10 md:z-auto hidden md:flex flex-col items-center space-y-6" style="min-width: 64px;">
+      <span class="font-bold text-xl mb-8 text-blue-700">Meu CV</span>
+      <nav class="flex flex-col w-full items-center space-y-4">
+        <a href="index.html" class="flex flex-col items-center text-blue-500 hover:bg-blue-100 rounded px-2 py-2">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 md:h-6 md:w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M13 5v6h6m-6 0H7v6h6v-6z" /></svg>
+          <span class="mt-1 hidden md:inline">Início</span>
+        </a>
+        <a href="about.html" class="flex flex-col items-center text-blue-500 hover:bg-blue-100 rounded px-2 py-2">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 md:h-6 md:w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5.121 17.804A13.937 13.937 0 0112 15c2.485 0 4.797 0.657 6.879 1.804M15 11a3 3 0 11-6 0 3 3 0 016 0z" /></svg>
+          <span class="mt-1 hidden md:inline">Sobre</span>
+        </a>
+        <a href="portfolio.html" class="flex flex-col items-center text-blue-500 hover:bg-blue-100 rounded px-2 py-2">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 md:h-6 md:w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2" fill="none"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 12h8M8 16h8M8 8h8" /></svg>
+          <span class="mt-1 hidden md:inline">Portfólio</span>
+        </a>
+        <a href="curriculo.html" class="flex flex-col items-center text-blue-500 hover:bg-blue-100 rounded px-2 py-2">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 md:h-6 md:w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><rect x="4" y="4" width="16" height="16" rx="2" stroke="currentColor" stroke-width="2" fill="none"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 8h8M8 12h8M8 16h8" /></svg>
+          <span class="mt-1 hidden md:inline">Currículo</span>
+        </a>
+        <a href="contact.html" class="flex flex-col items-center text-blue-500 hover:bg-blue-100 rounded px-2 py-2">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 md:h-6 md:w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 12v1m0 4v1m-8-5v1m0 4v1m-2-7a2 2 0 012-2h8a2 2 0 012 2v8a2 2 0 01-2 2H6a2 2 0 01-2-2v-8z" /></svg>
+          <span class="mt-1 hidden md:inline">Contato</span>
+        </a>
+      </nav>
+    </aside>
+    <!-- Overlay Menu Hamburguer -->
+    <div id="menuOverlay" class="fixed inset-0 bg-[#222] bg-opacity-95 flex-col justify-center items-center z-50 hidden">
+      <button id="closeMenu" class="absolute top-6 right-6 text-[#ADFF2F] text-3xl font-bold">&times;</button>
+      <nav class="flex flex-col items-center justify-center h-full space-y-8">
+        <a href="index.html" class="flex items-center text-[#ADFF2F] text-2xl font-bold hover:text-white">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 mr-2" fill="none" viewBox="0 0 24 24" stroke="#ADFF2F"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M13 5v6h6m-6 0H7v6h6v-6z" /></svg>
+          Início
+        </a>
+        <a href="about.html" class="flex items-center text-[#ADFF2F] text-2xl font-bold hover:text-white">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 mr-2" fill="none" viewBox="0 0 24 24" stroke="#ADFF2F"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5.121 17.804A13.937 13.937 0 0112 15c2.485 0 4.797 0.657 6.879 1.804M15 11a3 3 0 11-6 0 3 3 0 016 0z" /></svg>
+          Sobre
+        </a>
+        <a href="portfolio.html" class="flex items-center text-[#ADFF2F] text-2xl font-bold hover:text-white">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 mr-2" fill="none" viewBox="0 0 24 24" stroke="#ADFF2F"><circle cx="12" cy="12" r="10" stroke="#ADFF2F" stroke-width="2" fill="none"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 12h8M8 16h8M8 8h8" /></svg>
+          Portfólio
+        </a>
+        <a href="curriculo.html" class="flex items-center text-[#ADFF2F] text-2xl font-bold hover:text-white">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 mr-2" fill="none" viewBox="0 0 24 24" stroke="#ADFF2F"><rect x="4" y="4" width="16" height="16" rx="2" stroke="#ADFF2F" stroke-width="2" fill="none"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 8h8M8 12h8M8 16h8" /></svg>
+          Currículo
+        </a>
+        <a href="contact.html" class="flex items-center text-[#ADFF2F] text-2xl font-bold hover:text-white">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 mr-2" fill="none" viewBox="0 0 24 24" stroke="#ADFF2F"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 12v1m0 4v1m-8-5v1m0 4v1m-2-7a2 2 0 012-2h8a2 2 0 012 2v8a2 2 0 01-2 2H6a2 2 0 01-2-2v-8z" /></svg>
+          Contato
+        </a>
+      </nav>
+    </div>
+  <script>
+    const menuBtn = document.getElementById('menuBtn');
+    const menuOverlay = document.getElementById('menuOverlay');
+    const closeMenu = document.getElementById('closeMenu');
+    menuBtn.addEventListener('click', () => {
+      menuOverlay.classList.remove('hidden');
+    });
+    closeMenu.addEventListener('click', () => {
+      menuOverlay.classList.add('hidden');
+    });
+    // Fecha o menu ao clicar fora do nav
+    menuOverlay.addEventListener('click', (e) => {
+      if (e.target === menuOverlay) {
+        menuOverlay.classList.add('hidden');
+      }
+    });
+  </script>
+  <main class="flex-1 p-8 transition-all duration-300" style="margin-left: 6rem;">
+  <h1 class="text-3xl font-bold mb-4 text-blue-700">Contato</h1>
+  <div class="flex flex-col md:flex-row gap-4">
+  <div class="max-w-lg w-full mb-6">
+    <div class="flex items-center mb-1">
+      <svg class="w-5 h-5 text-[#3B8183] mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 12v1m0 4v1m-8-5v1m0 4v1m-2-7a2 2 0 012-2h8a2 2 0 012 2v8a2 2 0 01-2 2H6a2 2 0 01-2-2v-8z" /></svg>
+      <span class="text-[#8B8989]">rafaelsp20@hotmail.com</span>
+    </div>
+    <div class="flex items-center mb-3">
+      <svg class="w-5 h-5 text-[#ADFF2F] mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 10a1 1 0 011-1h2a1 1 0 011 1v10a1 1 0 01-1 1H4a1 1 0 01-1-1V10zm7-7h2a1 1 0 011 1v17a1 1 0 01-1 1h-2a1 1 0 01-1-1V4a1 1 0 011-1zm7 7h2a1 1 0 011 1v10a1 1 0 01-1 1h-2a1 1 0 01-1-1V10a1 1 0 011-1z" /></svg>
+      <span class="text-[#8B8989]">(11) 9.7212 – 0223</span>
+    </div>
+    <div class="flex items-center mb-3">
+      <svg class="w-5 h-5 text-[#3B8183] mr-2" fill="currentColor" viewBox="0 0 24 24"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.84 1.236 1.84 1.236 1.07 1.834 2.809 1.304 3.495.997.108-.775.418-1.305.762-1.605-2.665-.305-5.466-1.334-5.466-5.93 0-1.31.469-2.381 1.236-3.221-.124-.303-.535-1.523.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.873.119 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.803 5.624-5.475 5.921.43.371.823 1.102.823 2.222v3.293c0 .322.218.694.825.576C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12z"/></svg>
+      <a href="https://github.com/rafaelsp20" target="_blank" class="text-[#ADFF2F] hover:underline">github.com/rafaelsp20</a>
+    </div>
+    <div class="flex items-center mb-3">
+      <svg class="w-5 h-5 text-[#3B8183] mr-2" fill="currentColor" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.761 0 5-2.239 5-5v-14c0-2.761-2.239-5-5-5zm-11 19h-3v-10h3v10zm-1.5-11.268c-.966 0-1.75-.784-1.75-1.75s.784-1.75 1.75-1.75 1.75.784 1.75 1.75-.784 1.75-1.75 1.75zm13.5 11.268h-3v-5.604c0-1.337-.026-3.063-1.868-3.063-1.868 0-2.154 1.459-2.154 2.967v5.7h-3v-10h2.881v1.367h.041c.401-.761 1.381-1.563 2.841-1.563 3.039 0 3.601 2.001 3.601 4.601v5.595z"/></svg>
+      <a href="https://www.linkedin.com/in/rferreirasp20" target="_blank" class="text-[#ADFF2F] hover:underline">linkedin.com/in/rferreirasp20</a>
+    </div>
+  </div>
+  <form class="max-w-lg bg-white p-6 rounded shadow">
+          <label class="block mb-2 font-semibold">Nome</label>
+          <input type="text" class="w-full mb-4 p-2 border rounded" placeholder="Seu nome">
+          <label class="block mb-2 font-semibold">Email</label>
+          <input type="email" class="w-full mb-4 p-2 border rounded" placeholder="Seu email">
+          <label class="block mb-2 font-semibold">Mensagem</label>
+          <textarea class="w-full mb-4 p-2 border rounded" placeholder="Sua mensagem"></textarea>
+          <button type="submit" class="bg-blue-500 text-white px-4 py-2 rounded">Enviar</button>
+        </form>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

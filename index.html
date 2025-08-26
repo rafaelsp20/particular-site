@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Página Inicial</title>
+  <link href="dist/output.css" rel="stylesheet">
+</head>
+<body class="bg-gray-100 text-gray-900">
+    <!-- Menu Hamburguer -->
+    <button id="menuBtn" class="md:hidden fixed top-4 left-4 z-50 bg-[#222] p-2 rounded text-white focus:outline-none">
+      <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+      </svg>
+    </button>
+    <!-- Sidebar padrão para desktop -->
+    <aside class="bg-white shadow h-screen w-16 md:w-64 p-2 md:p-6 fixed md:relative transition-all duration-300 md:min-h-screen z-10 md:z-auto hidden md:flex flex-col items-center space-y-6" style="min-width: 64px;">
+      <span class="font-bold text-xl mb-8 text-blue-700">Meu CV</span>
+      <nav class="flex flex-col w-full items-center space-y-4">
+        <a href="index.html" class="flex flex-col items-center text-blue-500 hover:bg-blue-100 rounded px-2 py-2">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 md:h-6 md:w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M13 5v6h6m-6 0H7v6h6v-6z" /></svg>
+          <span class="mt-1 hidden md:inline">Início</span>
+        </a>
+        <a href="about.html" class="flex flex-col items-center text-blue-500 hover:bg-blue-100 rounded px-2 py-2">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 md:h-6 md:w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5.121 17.804A13.937 13.937 0 0112 15c2.485 0 4.797 0.657 6.879 1.804M15 11a3 3 0 11-6 0 3 3 0 016 0z" /></svg>
+          <span class="mt-1 hidden md:inline">Sobre</span>
+        </a>
+        <a href="portfolio.html" class="flex flex-col items-center text-blue-500 hover:bg-blue-100 rounded px-2 py-2">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 md:h-6 md:w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2" fill="none"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 12h8M8 16h8M8 8h8" /></svg>
+          <span class="mt-1 hidden md:inline">Portfólio</span>
+        </a>
+        <a href="curriculo.html" class="flex flex-col items-center text-blue-500 hover:bg-blue-100 rounded px-2 py-2">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 md:h-6 md:w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><rect x="4" y="4" width="16" height="16" rx="2" stroke="currentColor" stroke-width="2" fill="none"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 8h8M8 12h8M8 16h8" /></svg>
+          <span class="mt-1 hidden md:inline">Currículo</span>
+        </a>
+        <a href="contact.html" class="flex flex-col items-center text-blue-500 hover:bg-blue-100 rounded px-2 py-2">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 md:h-6 md:w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 12v1m0 4v1m-8-5v1m0 4v1m-2-7a2 2 0 012-2h8a2 2 0 012 2v8a2 2 0 01-2 2H6a2 2 0 01-2-2v-8z" /></svg>
+          <span class="mt-1 hidden md:inline">Contato</span>
+        </a>
+      </nav>
+    </aside>
+    <!-- Overlay Menu Hamburguer -->
+  <div id="menuOverlay" class="fixed inset-0 bg-gray-900 hidden flex-col justify-center items-center w-full h-full z-50" style="background-color: #1a202c !important; min-width: 100vw; min-height: 100vh;">
+      <button id="closeMenu" class="absolute top-6 right-6 text-[#ADFF2F] text-3xl font-bold">&times;</button>
+      <nav class="flex flex-col items-center justify-center h-screen w-screen space-y-8">
+  <a href="index.html" class="flex flex-col items-center justify-center text-white text-2xl font-normal hover:text-[#ADFF2F]">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 mr-2" fill="none" viewBox="0 0 24 24" stroke="#ADFF2F"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M13 5v6h6m-6 0H7v6h6v-6z" /></svg>
+          Início
+        </a>
+  <a href="about.html" class="flex flex-col items-center justify-center text-white text-2xl font-normal hover:text-[#ADFF2F]">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 mr-2" fill="none" viewBox="0 0 24 24" stroke="#ADFF2F"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5.121 17.804A13.937 13.937 0 0112 15c2.485 0 4.797 0.657 6.879 1.804M15 11a3 3 0 11-6 0 3 3 0 016 0z" /></svg>
+          Sobre
+        </a>
+  <a href="portfolio.html" class="flex flex-col items-center justify-center text-white text-2xl font-normal hover:text-[#ADFF2F]">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 mr-2" fill="none" viewBox="0 0 24 24" stroke="#ADFF2F"><circle cx="12" cy="12" r="10" stroke="#ADFF2F" stroke-width="2" fill="none"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 12h8M8 16h8M8 8h8" /></svg>
+          Portfólio
+        </a>
+  <a href="curriculo.html" class="flex flex-col items-center justify-center text-white text-2xl font-normal hover:text-[#ADFF2F]">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 mr-2" fill="none" viewBox="0 0 24 24" stroke="#ADFF2F"><rect x="4" y="4" width="16" height="16" rx="2" stroke="#ADFF2F" stroke-width="2" fill="none"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 8h8M8 12h8M8 16h8" /></svg>
+          Currículo
+        </a>
+  <a href="contact.html" class="flex flex-col items-center justify-center text-white text-2xl font-normal hover:text-[#ADFF2F]">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 mr-2" fill="none" viewBox="0 0 24 24" stroke="#ADFF2F"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 12v1m0 4v1m-8-5v1m0 4v1m-2-7a2 2 0 012-2h8a2 2 0 012 2v8a2 2 0 01-2 2H6a2 2 0 01-2-2v-8z" /></svg>
+          Contato
+        </a>
+      </nav>
+    </div>
+  <script>
+    const menuBtn = document.getElementById('menuBtn');
+    const menuOverlay = document.getElementById('menuOverlay');
+    const closeMenu = document.getElementById('closeMenu');
+    menuBtn.addEventListener('click', () => {
+      menuOverlay.classList.remove('hidden');
+    });
+    closeMenu.addEventListener('click', () => {
+      menuOverlay.classList.add('hidden');
+    });
+    // Fecha o menu ao clicar fora do nav
+    menuOverlay.addEventListener('click', (e) => {
+      if (e.target === menuOverlay) {
+        menuOverlay.classList.add('hidden');
+      }
+    });
+  </script>
+  <main class="flex-1 p-8 sidebar-space transition-all duration-300">
+      <h1 class="text-3xl font-bold mb-4">Bem-vindo ao meu site pessoal!</h1>
+      <p class="mb-2">Esta é a página inicial do seu currículo ou portfólio.</p>
+    </main>
+  </div>
+  <main class="p-8">
+    <h1 class="text-3xl font-bold mb-4">Bem-vindo ao meu site pessoal!</h1>
+    <p class="mb-2">Esta é a página inicial do seu currículo ou portfólio.</p>
+  </main>
+</body>
+</html>

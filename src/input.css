@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer utilities {
+	.sidebar-space {
+		margin-left: 4rem;
+	}
+		@media (min-width: 768px) {
+			.sidebar-space {
+				margin-left: 10rem;
+			}
+		}
+}
